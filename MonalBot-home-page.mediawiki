@@ -4,9 +4,11 @@ MonAlBot is a PHP script dedicated to support the monitor of the contribute of W
 
 == Main web site ==
 
-Monalbot main site is at https://www.forsi.it/wp/monalbot.php (thanks to Daniele for the kind hosting).
+MonAlbot main site is at https://www.forsi.it/wp/monalbot.php (thanks to Daniele for the kind hosting).
 
-==Use==
+==How to use it==
+
+[[https://github.com/FabC/MonalBot/blob/master/images/homepage.png]]
 
 The main page requests two parameters:
 
@@ -28,5 +30,16 @@ Instead of typing or copy a list of users, a list can be maintained on a page in
 Note: The link to the users can be embedded in any text of the page. The script scan the text and search for them.
 
 Note 2: The keyword "User" is relative to to the country of the MonAlBot installation and configuration. For example: an the italian installation will search for users of https://it.wikipedia.org and will search for users identified with <code>[[Utente:FabC]]</code>. An english installation will search for users of https://en.wikipedia.org and will search for users identified with <code>[[User:FabC]]</code>.
+
+===Results===
+
+The script generate a report page with:
+
+* List of users
+* One section for each user including
+:* Contributes to wikipedia 
+:* User pages created or modified (sandbox, personal pages, etc...)
+
+Note: the current version has a limit of 50 users per query.
 
 
