@@ -1,0 +1,28 @@
+=MonalBot - Wikipedia users monitoring tools=
+
+MonalBot is a PHP script dedicated to support the monitor of the contribute of Wikipedia users. It was born to support the instructors of Wikipedia training classes, but can also be used for generic groups of users, maybe sharing a project or a common interest.
+
+== Main web site ==
+
+Monalbot main site is at https://www.forsi.it/wp/monalbot.php (thanks to Daniele for the kind hosting).
+
+== Use ==
+
+The main page requests two parameters:
+
+* List of wikipedia users
+* Start date (optional, default 1-Jan-2016)
+
+The list of wikipedia users can have two formats:
+
+* List of users, each on a line
+* URL of a wikipedia page including one or more valid user names (see below)
+
+===List of users on a wiki page===
+
+Instead of typing or copy a list of users, a list can be maintained on a page in wiki format. User names in the page must be in a valid the wikilink format
+
+* [[User:FabC]]
+* [[User:FabC|Fabrizio Carrai]]
+
+
