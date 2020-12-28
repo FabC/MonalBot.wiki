@@ -1,6 +1,6 @@
 =MonAlBot - Wikipedia users monitoring tools=
 
-MonAlBot is a PHP script dedicated to support the monitor of the contribute of Wikipedia users. It was born to support the instructors of Wikipedia training classes, but can also be used for generic groups of users, maybe sharing a project or a common interest.
+MonAlBot is a PHP script dedicated to support the monitor of the contributes of Wikipedia users. It was born to support the instructors of Wikipedia training classes, but can also be used by generic groups of users, maybe working on a project or a sharing common interests.
 
 == Main web site ==
 
@@ -27,13 +27,13 @@ Instead of typing or copy a list of users, a list can be maintained on a page in
 * <code>[[User:FabC]]</code>
 * <code>[[User:FabC|Fabrizio Carrai]]</code>
 
-Note: The link to the users can be embedded in any text of the page. The script scan the text and search for them.
+Note 1: The link to the users can be embedded in any text of the page. The script scans the text and search for them.
 
-Note 2: The keyword "User" is relative to to the country of the MonAlBot installation and configuration. For example: an the italian installation will search for users of https://it.wikipedia.org and will search for users identified with <code>[[Utente:FabC]]</code>. An english installation will search for users of https://en.wikipedia.org and will search for users identified with <code>[[User:FabC]]</code>.
+Note 2: The keyword "User" is relative to the country of the MonAlBot installation and configuration. For example: an the italian installation will search for users of https://it.wikipedia.org and will search for users identified with <code>[[Utente:FabC]]</code>. An english installation will search for users of https://en.wikipedia.org and will search for users identified with <code>[[User:FabC]]</code>.
 
 ===Results===
 
-The script generate a report page with:
+The script generates a report page with:
 
 * List of users
 * One section for each user including
